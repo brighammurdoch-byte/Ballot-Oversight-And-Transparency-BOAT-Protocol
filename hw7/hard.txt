@@ -1,0 +1,21 @@
+To delete a node from a binary search tree, you need to replace it with the rightmost node in the left
+sub-tree or the leftmost node in the right sub-tree of the node that is being deleted. Because of the 
+structure of the data, the value of the rightmost node in the left sub-tree will always be less than 
+the node that is deleeted and more than the remainder of the nodes in the left sub-tree. The reverse 
+is true for the right sub-tree. In other words, these two alternative nodes are the values in the tree 
+immediately above and immediately below the node being deleted. Because of this property, selecting one 
+of these nodes wil ganantee that our data remains in the correct order. Most edge cases are taken care
+of by following this logic.
+
+If a node being deleted has only one sub-tree, you would select the apropriate node for that tree. If a 
+node has two sub-trees, selecting either tree is okay. It's a mostly arbitrary decision.
+
+If the node selected to replace the deleted node has a subchild (it will never have two children because
+it is always the right-most or the left-most in the sub-tree), that subchild will replace the selected 
+node.
+
+If the node has no children, (such as the root node in a tree with only one node, or a leaf node), simply 
+delete it. There are no children to orphan so we don't need to wory about writing additional logic.
+
+If someone atempts to delete a value not in the BTS, return None. If the BTS has no values in it, return 
+none with the same logic.
