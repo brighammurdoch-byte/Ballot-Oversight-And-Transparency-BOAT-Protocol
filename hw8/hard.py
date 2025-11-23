@@ -1,4 +1,4 @@
-# #Import libraries
+#Import libraries
 import networkx as nx
 
 #Count the nodes greater than 5.

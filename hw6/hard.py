@@ -12,7 +12,7 @@ def find_max_diff(list):
     return max_diff
 
 
-the_list = [2,3,4,8,100]
+the_list = [1,2,3,4,8]
 print (find_max_diff(the_list))
 
 #Big-O-Notation: O(n^2 + n) n = list size
